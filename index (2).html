@@ -1,0 +1,181 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Valentine's Day ❤️</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: 'Georgia', serif;
+            background: linear-gradient(135deg, #ffb6c1, #ff69b4, #ff1493);
+            overflow: hidden;
+        }
+
+        .container {
+            text-align: center;
+            background: rgba(255, 255, 255, 0.88);
+            padding: 45px 30px;
+            border-radius: 25px;
+            width: 90%;
+            max-width: 450px;
+            box-shadow: 0 10px 35px rgba(150, 0, 60, 0.25);
+            position: relative;
+            z-index: 2;
+            animation: appear 1.5s ease;
+        }
+
+        h1 {
+            color: #ff1493;
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+        }
+
+        .heart {
+            font-size: 75px;
+            animation: heartbeat 1.2s infinite;
+            margin: 20px 0;
+        }
+
+        p {
+            color: #8b004b;
+            font-size: 18px;
+            line-height: 1.7;
+            margin-bottom: 15px;
+        }
+
+        .message {
+            font-style: italic;
+            color: #d63384;
+            margin-top: 20px;
+        }
+
+        .signature {
+            margin-top: 25px;
+            font-weight: bold;
+            color: #ff1493;
+        }
+
+        .floating-heart {
+            position: absolute;
+            bottom: -50px;
+            color: rgba(255, 255, 255, 0.8);
+            font-size: 25px;
+            animation: float 8s linear infinite;
+        }
+
+        .floating-heart:nth-child(1) {
+            left: 10%;
+            animation-delay: 0s;
+        }
+
+        .floating-heart:nth-child(2) {
+            left: 30%;
+            animation-delay: 2s;
+        }
+
+        .floating-heart:nth-child(3) {
+            left: 60%;
+            animation-delay: 4s;
+        }
+
+        .floating-heart:nth-child(4) {
+            left: 85%;
+            animation-delay: 1s;
+        }
+
+        @keyframes heartbeat {
+            0%, 100% {
+                transform: scale(1);
+            }
+            50% {
+                transform: scale(1.2);
+            }
+        }
+
+        @keyframes float {
+            0% {
+                transform: translateY(0) rotate(0deg);
+                opacity: 0;
+            }
+            20% {
+                opacity: 1;
+            }
+            100% {
+                transform: translateY(-110vh) rotate(360deg);
+                opacity: 0;
+            }
+        }
+
+        @keyframes appear {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @media (max-width: 480px) {
+            h1 {
+                font-size: 2rem;
+            }
+
+            .container {
+                padding: 35px 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="floating-heart">❤️</div>
+    <div class="floating-heart">💕</div>
+    <div class="floating-heart">💗</div>
+    <div class="floating-heart">💖</div>
+
+    <div class="container">
+
+        <h1>Happy Valentine's Day!</h1>
+
+        <div class="heart">❤️</div>
+
+        <p>
+            To Someone Special,
+        </p>
+
+        <p class="message">
+            "You make my world brighter, 
+            my days happier, and my heart 
+            a little fuller every single day."
+        </p>
+
+        <p>
+            Thank you for being someone 
+            who makes life more beautiful.
+            I hope your day is filled with 
+            love, happiness, and endless smiles.
+        </p>
+
+        <div class="signature">
+            With Love, Always 💗
+        </div>
+
+    </div>
+
+</body>
+</html>
